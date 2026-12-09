@@ -1,0 +1,36 @@
+{
+  "title": "All Weighing Matrices of Order at Most 144",
+  "version": "1.0.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/weighing-matrices-144",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.33976",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "description": "Explicit construction and formal verification showing that a weighing matrix W(n,k) exists for every order n divisible by 4 with n <= 144 and every weight 0 <= k <= n. Explicit Goethals-Seidel quadruples close orders 116, 124, 132, 136 (except k = 135), and 140 (except k = 139), with Paley-type skew matrices for the remaining two cases, all certified in exact integer arithmetic and formalized in Lean 4 with Mathlib (zero sorry, standard axioms only), together with an exact re-check of all 1512 matrices of order <= 108 and a classical route audit.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "weighing matrices",
+    "Goethals-Seidel array",
+    "periodic autocorrelation",
+    "orthogonal designs",
+    "simulated annealing",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

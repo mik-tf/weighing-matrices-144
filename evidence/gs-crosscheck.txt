@@ -1,0 +1,7 @@
+order 116: 116 Goethals-Seidel matrices with W W^T = kI
+order 124: 124 Goethals-Seidel matrices with W W^T = kI
+order 132: 132 Goethals-Seidel matrices with W W^T = kI
+order 136: 135 Goethals-Seidel matrices with W W^T = kI
+order 140: 139 Goethals-Seidel matrices with W W^T = kI
+total: 646
+failures: 0

@@ -1,0 +1,6 @@
+lean/.lake/
+.lake/
+__pycache__/
+*.pyc
+build/
+.DS_Store

@@ -1,0 +1,35 @@
+⚠ [18250/19884] Replayed GSW.Basic
+warning: GSW/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GSW/Basic.lean:133:44: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gs, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.cons_val, neg_mul, mul_neg, neg_neg, Finset.sum_neg_distrib, sum_pp, sum_nn, sum_pn, sum_np, true_and,
+    false_and, ite_false, mul_zero, Fin.isValue, Fin.reduceEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GSW/Basic.lean:146:65: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GSW/Basic.lean:146:65: Unused tactic linter: `(right; ring1)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18251/19884] Ran GSW.Basic:irArts
+warning: GSW/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/19884] Replayed GSW.Realize
+warning: GSW/Realize.lean:39:6: Unused tactic linter: `exact tern_neg (hA _)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19876/19884] Replayed GSW.Paley
+warning: GSW/Paley.lean:112:0: automatically included section variable(s) unused in theorem `GSW.skewDouble_tern`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Build completed successfully (19884 jobs).
+
+real	0m4.065s
+user	0m5.876s
+sys	0m1.572s

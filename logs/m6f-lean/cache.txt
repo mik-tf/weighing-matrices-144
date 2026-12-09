@@ -1,0 +1,9 @@
+info: plausible: materializing new dependency
+info: plausible: fetching revision '054b228ce0ac61d767c6e71ba73a24728f191b72' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '054b228ce0ac61d767c6e71ba73a24728f191b72'
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 13 already-cached file(s) (9104 already decompressed)
+No files to download
+Decompressed 13 already-cached file(s)
+Completed successfully in 316 ms!

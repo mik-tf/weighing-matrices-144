@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this paper or verification code, please cite it as below."
+title: "All Weighing Matrices of Order at Most 144"
+type: article
+authors:
+  - family-names: "Perreault"
+    given-names: "Michaël"
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: "2026-12-09"
+version: "1.0.0"
+repository-code: "https://github.com/mik-tf/weighing-matrices-144"
+license: "CC-BY-4.0"
+keywords:
+  - "weighing matrices"
+  - "Goethals-Seidel array"
+  - "periodic autocorrelation"
+  - "orthogonal designs"
+  - "simulated annealing"
+  - "Lean 4"

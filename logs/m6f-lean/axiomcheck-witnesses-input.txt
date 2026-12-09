@@ -1,0 +1,1612 @@
+import GSW.W112_59
+import GSW.W112_61
+import GSW.W112_67
+import GSW.W112_71
+import GSW.W112_73
+import GSW.W112_77
+import GSW.W112_79
+import GSW.W112_83
+import GSW.W112_85
+import GSW.W112_87
+import GSW.W112_89
+import GSW.W112_93
+import GSW.W112_99
+import GSW.W116_0
+import GSW.W116_1
+import GSW.W116_2
+import GSW.W116_3
+import GSW.W116_4
+import GSW.W116_5
+import GSW.W116_6
+import GSW.W116_7
+import GSW.W116_8
+import GSW.W116_9
+import GSW.W116_10
+import GSW.W116_11
+import GSW.W116_12
+import GSW.W116_13
+import GSW.W116_14
+import GSW.W116_15
+import GSW.W116_16
+import GSW.W116_17
+import GSW.W116_18
+import GSW.W116_19
+import GSW.W116_20
+import GSW.W116_21
+import GSW.W116_22
+import GSW.W116_23
+import GSW.W116_24
+import GSW.W116_25
+import GSW.W116_26
+import GSW.W116_27
+import GSW.W116_28
+import GSW.W116_29
+import GSW.W116_30
+import GSW.W116_31
+import GSW.W116_32
+import GSW.W116_33
+import GSW.W116_34
+import GSW.W116_35
+import GSW.W116_36
+import GSW.W116_37
+import GSW.W116_38
+import GSW.W116_39
+import GSW.W116_40
+import GSW.W116_41
+import GSW.W116_42
+import GSW.W116_43
+import GSW.W116_44
+import GSW.W116_45
+import GSW.W116_46
+import GSW.W116_47
+import GSW.W116_48
+import GSW.W116_49
+import GSW.W116_50
+import GSW.W116_51
+import GSW.W116_52
+import GSW.W116_53
+import GSW.W116_54
+import GSW.W116_55
+import GSW.W116_56
+import GSW.W116_57
+import GSW.W116_58
+import GSW.W116_59
+import GSW.W116_60
+import GSW.W116_61
+import GSW.W116_62
+import GSW.W116_63
+import GSW.W116_64
+import GSW.W116_65
+import GSW.W116_66
+import GSW.W116_67
+import GSW.W116_68
+import GSW.W116_69
+import GSW.W116_70
+import GSW.W116_71
+import GSW.W116_72
+import GSW.W116_73
+import GSW.W116_74
+import GSW.W116_75
+import GSW.W116_76
+import GSW.W116_77
+import GSW.W116_78
+import GSW.W116_79
+import GSW.W116_80
+import GSW.W116_81
+import GSW.W116_82
+import GSW.W116_83
+import GSW.W116_84
+import GSW.W116_85
+import GSW.W116_86
+import GSW.W116_87
+import GSW.W116_88
+import GSW.W116_89
+import GSW.W116_90
+import GSW.W116_91
+import GSW.W116_92
+import GSW.W116_93
+import GSW.W116_94
+import GSW.W116_95
+import GSW.W116_96
+import GSW.W116_97
+import GSW.W116_98
+import GSW.W116_99
+import GSW.W116_100
+import GSW.W116_101
+import GSW.W116_102
+import GSW.W116_103
+import GSW.W116_104
+import GSW.W116_105
+import GSW.W116_106
+import GSW.W116_107
+import GSW.W116_108
+import GSW.W116_109
+import GSW.W116_110
+import GSW.W116_111
+import GSW.W116_112
+import GSW.W116_113
+import GSW.W116_114
+import GSW.W116_115
+import GSW.W116_116
+import GSW.W120_61
+import GSW.W120_67
+import GSW.W120_69
+import GSW.W120_71
+import GSW.W120_73
+import GSW.W120_79
+import GSW.W124_0
+import GSW.W124_1
+import GSW.W124_2
+import GSW.W124_3
+import GSW.W124_4
+import GSW.W124_5
+import GSW.W124_6
+import GSW.W124_7
+import GSW.W124_8
+import GSW.W124_9
+import GSW.W124_10
+import GSW.W124_11
+import GSW.W124_12
+import GSW.W124_13
+import GSW.W124_14
+import GSW.W124_15
+import GSW.W124_16
+import GSW.W124_17
+import GSW.W124_18
+import GSW.W124_19
+import GSW.W124_20
+import GSW.W124_21
+import GSW.W124_22
+import GSW.W124_23
+import GSW.W124_24
+import GSW.W124_25
+import GSW.W124_26
+import GSW.W124_27
+import GSW.W124_28
+import GSW.W124_29
+import GSW.W124_30
+import GSW.W124_31
+import GSW.W124_32
+import GSW.W124_33
+import GSW.W124_34
+import GSW.W124_35
+import GSW.W124_36
+import GSW.W124_37
+import GSW.W124_38
+import GSW.W124_39
+import GSW.W124_40
+import GSW.W124_41
+import GSW.W124_42
+import GSW.W124_43
+import GSW.W124_44
+import GSW.W124_45
+import GSW.W124_46
+import GSW.W124_47
+import GSW.W124_48
+import GSW.W124_49
+import GSW.W124_50
+import GSW.W124_51
+import GSW.W124_52
+import GSW.W124_53
+import GSW.W124_54
+import GSW.W124_55
+import GSW.W124_56
+import GSW.W124_57
+import GSW.W124_58
+import GSW.W124_59
+import GSW.W124_60
+import GSW.W124_61
+import GSW.W124_62
+import GSW.W124_63
+import GSW.W124_64
+import GSW.W124_65
+import GSW.W124_66
+import GSW.W124_67
+import GSW.W124_68
+import GSW.W124_69
+import GSW.W124_70
+import GSW.W124_71
+import GSW.W124_72
+import GSW.W124_73
+import GSW.W124_74
+import GSW.W124_75
+import GSW.W124_76
+import GSW.W124_77
+import GSW.W124_78
+import GSW.W124_79
+import GSW.W124_80
+import GSW.W124_81
+import GSW.W124_82
+import GSW.W124_83
+import GSW.W124_84
+import GSW.W124_85
+import GSW.W124_86
+import GSW.W124_87
+import GSW.W124_88
+import GSW.W124_89
+import GSW.W124_90
+import GSW.W124_91
+import GSW.W124_92
+import GSW.W124_93
+import GSW.W124_94
+import GSW.W124_95
+import GSW.W124_96
+import GSW.W124_97
+import GSW.W124_98
+import GSW.W124_99
+import GSW.W124_100
+import GSW.W124_101
+import GSW.W124_102
+import GSW.W124_103
+import GSW.W124_104
+import GSW.W124_105
+import GSW.W124_106
+import GSW.W124_107
+import GSW.W124_108
+import GSW.W124_109
+import GSW.W124_110
+import GSW.W124_111
+import GSW.W124_112
+import GSW.W124_113
+import GSW.W124_114
+import GSW.W124_115
+import GSW.W124_116
+import GSW.W124_117
+import GSW.W124_118
+import GSW.W124_119
+import GSW.W124_120
+import GSW.W124_121
+import GSW.W124_122
+import GSW.W124_123
+import GSW.W124_124
+import GSW.W132_0
+import GSW.W132_1
+import GSW.W132_2
+import GSW.W132_3
+import GSW.W132_4
+import GSW.W132_5
+import GSW.W132_6
+import GSW.W132_7
+import GSW.W132_8
+import GSW.W132_9
+import GSW.W132_10
+import GSW.W132_11
+import GSW.W132_12
+import GSW.W132_13
+import GSW.W132_14
+import GSW.W132_15
+import GSW.W132_16
+import GSW.W132_17
+import GSW.W132_18
+import GSW.W132_19
+import GSW.W132_20
+import GSW.W132_21
+import GSW.W132_22
+import GSW.W132_23
+import GSW.W132_24
+import GSW.W132_25
+import GSW.W132_26
+import GSW.W132_27
+import GSW.W132_28
+import GSW.W132_29
+import GSW.W132_30
+import GSW.W132_31
+import GSW.W132_32
+import GSW.W132_33
+import GSW.W132_34
+import GSW.W132_35
+import GSW.W132_36
+import GSW.W132_37
+import GSW.W132_38
+import GSW.W132_39
+import GSW.W132_40
+import GSW.W132_41
+import GSW.W132_42
+import GSW.W132_43
+import GSW.W132_44
+import GSW.W132_45
+import GSW.W132_46
+import GSW.W132_47
+import GSW.W132_48
+import GSW.W132_49
+import GSW.W132_50
+import GSW.W132_51
+import GSW.W132_52
+import GSW.W132_53
+import GSW.W132_54
+import GSW.W132_55
+import GSW.W132_56
+import GSW.W132_57
+import GSW.W132_58
+import GSW.W132_59
+import GSW.W132_60
+import GSW.W132_61
+import GSW.W132_62
+import GSW.W132_63
+import GSW.W132_64
+import GSW.W132_65
+import GSW.W132_66
+import GSW.W132_67
+import GSW.W132_68
+import GSW.W132_69
+import GSW.W132_70
+import GSW.W132_71
+import GSW.W132_72
+import GSW.W132_73
+import GSW.W132_74
+import GSW.W132_75
+import GSW.W132_76
+import GSW.W132_77
+import GSW.W132_78
+import GSW.W132_79
+import GSW.W132_80
+import GSW.W132_81
+import GSW.W132_82
+import GSW.W132_83
+import GSW.W132_84
+import GSW.W132_85
+import GSW.W132_86
+import GSW.W132_87
+import GSW.W132_88
+import GSW.W132_89
+import GSW.W132_90
+import GSW.W132_91
+import GSW.W132_92
+import GSW.W132_93
+import GSW.W132_94
+import GSW.W132_95
+import GSW.W132_96
+import GSW.W132_97
+import GSW.W132_98
+import GSW.W132_99
+import GSW.W132_100
+import GSW.W132_101
+import GSW.W132_102
+import GSW.W132_103
+import GSW.W132_104
+import GSW.W132_105
+import GSW.W132_106
+import GSW.W132_107
+import GSW.W132_108
+import GSW.W132_109
+import GSW.W132_110
+import GSW.W132_111
+import GSW.W132_112
+import GSW.W132_113
+import GSW.W132_114
+import GSW.W132_115
+import GSW.W132_116
+import GSW.W132_117
+import GSW.W132_118
+import GSW.W132_119
+import GSW.W132_120
+import GSW.W132_121
+import GSW.W132_122
+import GSW.W132_123
+import GSW.W132_124
+import GSW.W132_125
+import GSW.W132_126
+import GSW.W132_127
+import GSW.W132_128
+import GSW.W132_129
+import GSW.W132_130
+import GSW.W132_131
+import GSW.W132_132
+import GSW.W136_0
+import GSW.W136_1
+import GSW.W136_2
+import GSW.W136_3
+import GSW.W136_4
+import GSW.W136_5
+import GSW.W136_6
+import GSW.W136_7
+import GSW.W136_8
+import GSW.W136_9
+import GSW.W136_10
+import GSW.W136_11
+import GSW.W136_12
+import GSW.W136_13
+import GSW.W136_14
+import GSW.W136_15
+import GSW.W136_16
+import GSW.W136_17
+import GSW.W136_18
+import GSW.W136_19
+import GSW.W136_20
+import GSW.W136_21
+import GSW.W136_22
+import GSW.W136_23
+import GSW.W136_24
+import GSW.W136_25
+import GSW.W136_26
+import GSW.W136_27
+import GSW.W136_28
+import GSW.W136_29
+import GSW.W136_30
+import GSW.W136_31
+import GSW.W136_32
+import GSW.W136_33
+import GSW.W136_34
+import GSW.W136_35
+import GSW.W136_36
+import GSW.W136_37
+import GSW.W136_38
+import GSW.W136_39
+import GSW.W136_40
+import GSW.W136_41
+import GSW.W136_42
+import GSW.W136_43
+import GSW.W136_44
+import GSW.W136_45
+import GSW.W136_46
+import GSW.W136_47
+import GSW.W136_48
+import GSW.W136_49
+import GSW.W136_50
+import GSW.W136_51
+import GSW.W136_52
+import GSW.W136_53
+import GSW.W136_54
+import GSW.W136_55
+import GSW.W136_56
+import GSW.W136_57
+import GSW.W136_58
+import GSW.W136_59
+import GSW.W136_60
+import GSW.W136_61
+import GSW.W136_62
+import GSW.W136_63
+import GSW.W136_64
+import GSW.W136_65
+import GSW.W136_66
+import GSW.W136_67
+import GSW.W136_68
+import GSW.W136_69
+import GSW.W136_70
+import GSW.W136_71
+import GSW.W136_72
+import GSW.W136_73
+import GSW.W136_74
+import GSW.W136_75
+import GSW.W136_76
+import GSW.W136_77
+import GSW.W136_78
+import GSW.W136_79
+import GSW.W136_80
+import GSW.W136_81
+import GSW.W136_82
+import GSW.W136_83
+import GSW.W136_84
+import GSW.W136_85
+import GSW.W136_86
+import GSW.W136_87
+import GSW.W136_88
+import GSW.W136_89
+import GSW.W136_90
+import GSW.W136_91
+import GSW.W136_92
+import GSW.W136_93
+import GSW.W136_94
+import GSW.W136_95
+import GSW.W136_96
+import GSW.W136_97
+import GSW.W136_98
+import GSW.W136_99
+import GSW.W136_100
+import GSW.W136_101
+import GSW.W136_102
+import GSW.W136_103
+import GSW.W136_104
+import GSW.W136_105
+import GSW.W136_106
+import GSW.W136_107
+import GSW.W136_108
+import GSW.W136_109
+import GSW.W136_110
+import GSW.W136_111
+import GSW.W136_112
+import GSW.W136_113
+import GSW.W136_114
+import GSW.W136_115
+import GSW.W136_116
+import GSW.W136_117
+import GSW.W136_118
+import GSW.W136_119
+import GSW.W136_120
+import GSW.W136_121
+import GSW.W136_122
+import GSW.W136_123
+import GSW.W136_124
+import GSW.W136_125
+import GSW.W136_126
+import GSW.W136_127
+import GSW.W136_128
+import GSW.W136_129
+import GSW.W136_130
+import GSW.W136_131
+import GSW.W136_132
+import GSW.W136_133
+import GSW.W136_134
+import GSW.W136_136
+import GSW.W140_0
+import GSW.W140_1
+import GSW.W140_2
+import GSW.W140_3
+import GSW.W140_4
+import GSW.W140_5
+import GSW.W140_6
+import GSW.W140_7
+import GSW.W140_8
+import GSW.W140_9
+import GSW.W140_10
+import GSW.W140_11
+import GSW.W140_12
+import GSW.W140_13
+import GSW.W140_14
+import GSW.W140_15
+import GSW.W140_16
+import GSW.W140_17
+import GSW.W140_18
+import GSW.W140_19
+import GSW.W140_20
+import GSW.W140_21
+import GSW.W140_22
+import GSW.W140_23
+import GSW.W140_24
+import GSW.W140_25
+import GSW.W140_26
+import GSW.W140_27
+import GSW.W140_28
+import GSW.W140_29
+import GSW.W140_30
+import GSW.W140_31
+import GSW.W140_32
+import GSW.W140_33
+import GSW.W140_34
+import GSW.W140_35
+import GSW.W140_36
+import GSW.W140_37
+import GSW.W140_38
+import GSW.W140_39
+import GSW.W140_40
+import GSW.W140_41
+import GSW.W140_42
+import GSW.W140_43
+import GSW.W140_44
+import GSW.W140_45
+import GSW.W140_46
+import GSW.W140_47
+import GSW.W140_48
+import GSW.W140_49
+import GSW.W140_50
+import GSW.W140_51
+import GSW.W140_52
+import GSW.W140_53
+import GSW.W140_54
+import GSW.W140_55
+import GSW.W140_56
+import GSW.W140_57
+import GSW.W140_58
+import GSW.W140_59
+import GSW.W140_60
+import GSW.W140_61
+import GSW.W140_62
+import GSW.W140_63
+import GSW.W140_64
+import GSW.W140_65
+import GSW.W140_66
+import GSW.W140_67
+import GSW.W140_68
+import GSW.W140_69
+import GSW.W140_70
+import GSW.W140_71
+import GSW.W140_72
+import GSW.W140_73
+import GSW.W140_74
+import GSW.W140_75
+import GSW.W140_76
+import GSW.W140_77
+import GSW.W140_78
+import GSW.W140_79
+import GSW.W140_80
+import GSW.W140_81
+import GSW.W140_82
+import GSW.W140_83
+import GSW.W140_84
+import GSW.W140_85
+import GSW.W140_86
+import GSW.W140_87
+import GSW.W140_88
+import GSW.W140_89
+import GSW.W140_90
+import GSW.W140_91
+import GSW.W140_92
+import GSW.W140_93
+import GSW.W140_94
+import GSW.W140_95
+import GSW.W140_96
+import GSW.W140_97
+import GSW.W140_98
+import GSW.W140_99
+import GSW.W140_100
+import GSW.W140_101
+import GSW.W140_102
+import GSW.W140_103
+import GSW.W140_104
+import GSW.W140_105
+import GSW.W140_106
+import GSW.W140_107
+import GSW.W140_108
+import GSW.W140_109
+import GSW.W140_110
+import GSW.W140_111
+import GSW.W140_112
+import GSW.W140_113
+import GSW.W140_114
+import GSW.W140_115
+import GSW.W140_116
+import GSW.W140_117
+import GSW.W140_118
+import GSW.W140_119
+import GSW.W140_120
+import GSW.W140_121
+import GSW.W140_122
+import GSW.W140_123
+import GSW.W140_124
+import GSW.W140_125
+import GSW.W140_126
+import GSW.W140_127
+import GSW.W140_128
+import GSW.W140_129
+import GSW.W140_130
+import GSW.W140_131
+import GSW.W140_132
+import GSW.W140_133
+import GSW.W140_134
+import GSW.W140_135
+import GSW.W140_136
+import GSW.W140_137
+import GSW.W140_138
+import GSW.W140_140
+import GSW.W148_0
+import GSW.W148_1
+import GSW.W148_2
+import GSW.W148_3
+import GSW.W148_4
+import GSW.W148_5
+import GSW.W148_6
+import GSW.W148_7
+import GSW.W148_8
+import GSW.W148_9
+import GSW.W148_10
+import GSW.W148_11
+import GSW.W148_12
+import GSW.W148_13
+import GSW.W148_14
+import GSW.W148_15
+import GSW.W148_16
+import GSW.W148_17
+import GSW.W148_18
+import GSW.W148_19
+import GSW.W148_20
+import GSW.W148_21
+import GSW.W148_22
+import GSW.W148_23
+import GSW.W148_24
+import GSW.W148_25
+import GSW.W148_26
+import GSW.W148_27
+import GSW.W148_28
+import GSW.W148_29
+import GSW.W148_30
+import GSW.W148_31
+import GSW.W148_32
+import GSW.W148_33
+import GSW.W148_34
+import GSW.W148_35
+import GSW.W148_36
+import GSW.W148_37
+import GSW.W148_38
+import GSW.W148_39
+import GSW.W148_40
+import GSW.W148_41
+import GSW.W148_42
+import GSW.W148_43
+import GSW.W148_44
+import GSW.W148_45
+import GSW.W148_46
+import GSW.W148_47
+import GSW.W148_48
+import GSW.W148_49
+import GSW.W148_50
+import GSW.W148_51
+import GSW.W148_52
+import GSW.W148_53
+import GSW.W148_54
+import GSW.W148_55
+import GSW.W148_56
+import GSW.W148_57
+import GSW.W148_58
+import GSW.W148_59
+import GSW.W148_60
+import GSW.W148_61
+import GSW.W148_62
+import GSW.W148_63
+import GSW.W148_64
+import GSW.W148_65
+import GSW.W148_66
+import GSW.W148_67
+import GSW.W148_68
+import GSW.W148_69
+import GSW.W148_70
+import GSW.W148_71
+import GSW.W148_72
+import GSW.W148_73
+import GSW.W148_74
+import GSW.W148_75
+import GSW.W148_76
+import GSW.W148_77
+import GSW.W148_78
+import GSW.W148_79
+import GSW.W148_80
+import GSW.W148_81
+import GSW.W148_82
+import GSW.W148_83
+import GSW.W148_84
+import GSW.W148_85
+import GSW.W148_86
+import GSW.W148_87
+import GSW.W148_88
+import GSW.W148_89
+import GSW.W148_90
+import GSW.W148_91
+import GSW.W148_92
+import GSW.W148_93
+import GSW.W148_94
+import GSW.W148_95
+import GSW.W148_96
+import GSW.W148_97
+import GSW.W148_98
+import GSW.W148_99
+import GSW.W148_100
+import GSW.W148_101
+import GSW.W148_102
+import GSW.W148_103
+import GSW.W148_104
+import GSW.W148_105
+import GSW.W148_106
+import GSW.W148_107
+import GSW.W148_108
+import GSW.W148_109
+import GSW.W148_110
+import GSW.W148_111
+import GSW.W148_112
+import GSW.W148_113
+import GSW.W148_114
+import GSW.W148_115
+import GSW.W148_116
+import GSW.W148_117
+import GSW.W148_118
+import GSW.W148_119
+import GSW.W148_120
+import GSW.W148_121
+import GSW.W148_122
+import GSW.W148_123
+import GSW.W148_124
+import GSW.W148_125
+import GSW.W148_127
+import GSW.W148_128
+import GSW.W148_132
+import GSW.W148_139
+import GSW.W148_142
+import GSW.W148_143
+import GSW.W148_144
+import GSW.W148_145
+import GSW.W148_146
+import GSW.W148_148
+#print axioms GSW.W112_59.gram
+#print axioms GSW.W112_61.gram
+#print axioms GSW.W112_67.gram
+#print axioms GSW.W112_71.gram
+#print axioms GSW.W112_73.gram
+#print axioms GSW.W112_77.gram
+#print axioms GSW.W112_79.gram
+#print axioms GSW.W112_83.gram
+#print axioms GSW.W112_85.gram
+#print axioms GSW.W112_87.gram
+#print axioms GSW.W112_89.gram
+#print axioms GSW.W112_93.gram
+#print axioms GSW.W112_99.gram
+#print axioms GSW.W116_0.gram
+#print axioms GSW.W116_1.gram
+#print axioms GSW.W116_2.gram
+#print axioms GSW.W116_3.gram
+#print axioms GSW.W116_4.gram
+#print axioms GSW.W116_5.gram
+#print axioms GSW.W116_6.gram
+#print axioms GSW.W116_7.gram
+#print axioms GSW.W116_8.gram
+#print axioms GSW.W116_9.gram
+#print axioms GSW.W116_10.gram
+#print axioms GSW.W116_11.gram
+#print axioms GSW.W116_12.gram
+#print axioms GSW.W116_13.gram
+#print axioms GSW.W116_14.gram
+#print axioms GSW.W116_15.gram
+#print axioms GSW.W116_16.gram
+#print axioms GSW.W116_17.gram
+#print axioms GSW.W116_18.gram
+#print axioms GSW.W116_19.gram
+#print axioms GSW.W116_20.gram
+#print axioms GSW.W116_21.gram
+#print axioms GSW.W116_22.gram
+#print axioms GSW.W116_23.gram
+#print axioms GSW.W116_24.gram
+#print axioms GSW.W116_25.gram
+#print axioms GSW.W116_26.gram
+#print axioms GSW.W116_27.gram
+#print axioms GSW.W116_28.gram
+#print axioms GSW.W116_29.gram
+#print axioms GSW.W116_30.gram
+#print axioms GSW.W116_31.gram
+#print axioms GSW.W116_32.gram
+#print axioms GSW.W116_33.gram
+#print axioms GSW.W116_34.gram
+#print axioms GSW.W116_35.gram
+#print axioms GSW.W116_36.gram
+#print axioms GSW.W116_37.gram
+#print axioms GSW.W116_38.gram
+#print axioms GSW.W116_39.gram
+#print axioms GSW.W116_40.gram
+#print axioms GSW.W116_41.gram
+#print axioms GSW.W116_42.gram
+#print axioms GSW.W116_43.gram
+#print axioms GSW.W116_44.gram
+#print axioms GSW.W116_45.gram
+#print axioms GSW.W116_46.gram
+#print axioms GSW.W116_47.gram
+#print axioms GSW.W116_48.gram
+#print axioms GSW.W116_49.gram
+#print axioms GSW.W116_50.gram
+#print axioms GSW.W116_51.gram
+#print axioms GSW.W116_52.gram
+#print axioms GSW.W116_53.gram
+#print axioms GSW.W116_54.gram
+#print axioms GSW.W116_55.gram
+#print axioms GSW.W116_56.gram
+#print axioms GSW.W116_57.gram
+#print axioms GSW.W116_58.gram
+#print axioms GSW.W116_59.gram
+#print axioms GSW.W116_60.gram
+#print axioms GSW.W116_61.gram
+#print axioms GSW.W116_62.gram
+#print axioms GSW.W116_63.gram
+#print axioms GSW.W116_64.gram
+#print axioms GSW.W116_65.gram
+#print axioms GSW.W116_66.gram
+#print axioms GSW.W116_67.gram
+#print axioms GSW.W116_68.gram
+#print axioms GSW.W116_69.gram
+#print axioms GSW.W116_70.gram
+#print axioms GSW.W116_71.gram
+#print axioms GSW.W116_72.gram
+#print axioms GSW.W116_73.gram
+#print axioms GSW.W116_74.gram
+#print axioms GSW.W116_75.gram
+#print axioms GSW.W116_76.gram
+#print axioms GSW.W116_77.gram
+#print axioms GSW.W116_78.gram
+#print axioms GSW.W116_79.gram
+#print axioms GSW.W116_80.gram
+#print axioms GSW.W116_81.gram
+#print axioms GSW.W116_82.gram
+#print axioms GSW.W116_83.gram
+#print axioms GSW.W116_84.gram
+#print axioms GSW.W116_85.gram
+#print axioms GSW.W116_86.gram
+#print axioms GSW.W116_87.gram
+#print axioms GSW.W116_88.gram
+#print axioms GSW.W116_89.gram
+#print axioms GSW.W116_90.gram
+#print axioms GSW.W116_91.gram
+#print axioms GSW.W116_92.gram
+#print axioms GSW.W116_93.gram
+#print axioms GSW.W116_94.gram
+#print axioms GSW.W116_95.gram
+#print axioms GSW.W116_96.gram
+#print axioms GSW.W116_97.gram
+#print axioms GSW.W116_98.gram
+#print axioms GSW.W116_99.gram
+#print axioms GSW.W116_100.gram
+#print axioms GSW.W116_101.gram
+#print axioms GSW.W116_102.gram
+#print axioms GSW.W116_103.gram
+#print axioms GSW.W116_104.gram
+#print axioms GSW.W116_105.gram
+#print axioms GSW.W116_106.gram
+#print axioms GSW.W116_107.gram
+#print axioms GSW.W116_108.gram
+#print axioms GSW.W116_109.gram
+#print axioms GSW.W116_110.gram
+#print axioms GSW.W116_111.gram
+#print axioms GSW.W116_112.gram
+#print axioms GSW.W116_113.gram
+#print axioms GSW.W116_114.gram
+#print axioms GSW.W116_115.gram
+#print axioms GSW.W116_116.gram
+#print axioms GSW.W120_61.gram
+#print axioms GSW.W120_67.gram
+#print axioms GSW.W120_69.gram
+#print axioms GSW.W120_71.gram
+#print axioms GSW.W120_73.gram
+#print axioms GSW.W120_79.gram
+#print axioms GSW.W124_0.gram
+#print axioms GSW.W124_1.gram
+#print axioms GSW.W124_2.gram
+#print axioms GSW.W124_3.gram
+#print axioms GSW.W124_4.gram
+#print axioms GSW.W124_5.gram
+#print axioms GSW.W124_6.gram
+#print axioms GSW.W124_7.gram
+#print axioms GSW.W124_8.gram
+#print axioms GSW.W124_9.gram
+#print axioms GSW.W124_10.gram
+#print axioms GSW.W124_11.gram
+#print axioms GSW.W124_12.gram
+#print axioms GSW.W124_13.gram
+#print axioms GSW.W124_14.gram
+#print axioms GSW.W124_15.gram
+#print axioms GSW.W124_16.gram
+#print axioms GSW.W124_17.gram
+#print axioms GSW.W124_18.gram
+#print axioms GSW.W124_19.gram
+#print axioms GSW.W124_20.gram
+#print axioms GSW.W124_21.gram
+#print axioms GSW.W124_22.gram
+#print axioms GSW.W124_23.gram
+#print axioms GSW.W124_24.gram
+#print axioms GSW.W124_25.gram
+#print axioms GSW.W124_26.gram
+#print axioms GSW.W124_27.gram
+#print axioms GSW.W124_28.gram
+#print axioms GSW.W124_29.gram
+#print axioms GSW.W124_30.gram
+#print axioms GSW.W124_31.gram
+#print axioms GSW.W124_32.gram
+#print axioms GSW.W124_33.gram
+#print axioms GSW.W124_34.gram
+#print axioms GSW.W124_35.gram
+#print axioms GSW.W124_36.gram
+#print axioms GSW.W124_37.gram
+#print axioms GSW.W124_38.gram
+#print axioms GSW.W124_39.gram
+#print axioms GSW.W124_40.gram
+#print axioms GSW.W124_41.gram
+#print axioms GSW.W124_42.gram
+#print axioms GSW.W124_43.gram
+#print axioms GSW.W124_44.gram
+#print axioms GSW.W124_45.gram
+#print axioms GSW.W124_46.gram
+#print axioms GSW.W124_47.gram
+#print axioms GSW.W124_48.gram
+#print axioms GSW.W124_49.gram
+#print axioms GSW.W124_50.gram
+#print axioms GSW.W124_51.gram
+#print axioms GSW.W124_52.gram
+#print axioms GSW.W124_53.gram
+#print axioms GSW.W124_54.gram
+#print axioms GSW.W124_55.gram
+#print axioms GSW.W124_56.gram
+#print axioms GSW.W124_57.gram
+#print axioms GSW.W124_58.gram
+#print axioms GSW.W124_59.gram
+#print axioms GSW.W124_60.gram
+#print axioms GSW.W124_61.gram
+#print axioms GSW.W124_62.gram
+#print axioms GSW.W124_63.gram
+#print axioms GSW.W124_64.gram
+#print axioms GSW.W124_65.gram
+#print axioms GSW.W124_66.gram
+#print axioms GSW.W124_67.gram
+#print axioms GSW.W124_68.gram
+#print axioms GSW.W124_69.gram
+#print axioms GSW.W124_70.gram
+#print axioms GSW.W124_71.gram
+#print axioms GSW.W124_72.gram
+#print axioms GSW.W124_73.gram
+#print axioms GSW.W124_74.gram
+#print axioms GSW.W124_75.gram
+#print axioms GSW.W124_76.gram
+#print axioms GSW.W124_77.gram
+#print axioms GSW.W124_78.gram
+#print axioms GSW.W124_79.gram
+#print axioms GSW.W124_80.gram
+#print axioms GSW.W124_81.gram
+#print axioms GSW.W124_82.gram
+#print axioms GSW.W124_83.gram
+#print axioms GSW.W124_84.gram
+#print axioms GSW.W124_85.gram
+#print axioms GSW.W124_86.gram
+#print axioms GSW.W124_87.gram
+#print axioms GSW.W124_88.gram
+#print axioms GSW.W124_89.gram
+#print axioms GSW.W124_90.gram
+#print axioms GSW.W124_91.gram
+#print axioms GSW.W124_92.gram
+#print axioms GSW.W124_93.gram
+#print axioms GSW.W124_94.gram
+#print axioms GSW.W124_95.gram
+#print axioms GSW.W124_96.gram
+#print axioms GSW.W124_97.gram
+#print axioms GSW.W124_98.gram
+#print axioms GSW.W124_99.gram
+#print axioms GSW.W124_100.gram
+#print axioms GSW.W124_101.gram
+#print axioms GSW.W124_102.gram
+#print axioms GSW.W124_103.gram
+#print axioms GSW.W124_104.gram
+#print axioms GSW.W124_105.gram
+#print axioms GSW.W124_106.gram
+#print axioms GSW.W124_107.gram
+#print axioms GSW.W124_108.gram
+#print axioms GSW.W124_109.gram
+#print axioms GSW.W124_110.gram
+#print axioms GSW.W124_111.gram
+#print axioms GSW.W124_112.gram
+#print axioms GSW.W124_113.gram
+#print axioms GSW.W124_114.gram
+#print axioms GSW.W124_115.gram
+#print axioms GSW.W124_116.gram
+#print axioms GSW.W124_117.gram
+#print axioms GSW.W124_118.gram
+#print axioms GSW.W124_119.gram
+#print axioms GSW.W124_120.gram
+#print axioms GSW.W124_121.gram
+#print axioms GSW.W124_122.gram
+#print axioms GSW.W124_123.gram
+#print axioms GSW.W124_124.gram
+#print axioms GSW.W132_0.gram
+#print axioms GSW.W132_1.gram
+#print axioms GSW.W132_2.gram
+#print axioms GSW.W132_3.gram
+#print axioms GSW.W132_4.gram
+#print axioms GSW.W132_5.gram
+#print axioms GSW.W132_6.gram
+#print axioms GSW.W132_7.gram
+#print axioms GSW.W132_8.gram
+#print axioms GSW.W132_9.gram
+#print axioms GSW.W132_10.gram
+#print axioms GSW.W132_11.gram
+#print axioms GSW.W132_12.gram
+#print axioms GSW.W132_13.gram
+#print axioms GSW.W132_14.gram
+#print axioms GSW.W132_15.gram
+#print axioms GSW.W132_16.gram
+#print axioms GSW.W132_17.gram
+#print axioms GSW.W132_18.gram
+#print axioms GSW.W132_19.gram
+#print axioms GSW.W132_20.gram
+#print axioms GSW.W132_21.gram
+#print axioms GSW.W132_22.gram
+#print axioms GSW.W132_23.gram
+#print axioms GSW.W132_24.gram
+#print axioms GSW.W132_25.gram
+#print axioms GSW.W132_26.gram
+#print axioms GSW.W132_27.gram
+#print axioms GSW.W132_28.gram
+#print axioms GSW.W132_29.gram
+#print axioms GSW.W132_30.gram
+#print axioms GSW.W132_31.gram
+#print axioms GSW.W132_32.gram
+#print axioms GSW.W132_33.gram
+#print axioms GSW.W132_34.gram
+#print axioms GSW.W132_35.gram
+#print axioms GSW.W132_36.gram
+#print axioms GSW.W132_37.gram
+#print axioms GSW.W132_38.gram
+#print axioms GSW.W132_39.gram
+#print axioms GSW.W132_40.gram
+#print axioms GSW.W132_41.gram
+#print axioms GSW.W132_42.gram
+#print axioms GSW.W132_43.gram
+#print axioms GSW.W132_44.gram
+#print axioms GSW.W132_45.gram
+#print axioms GSW.W132_46.gram
+#print axioms GSW.W132_47.gram
+#print axioms GSW.W132_48.gram
+#print axioms GSW.W132_49.gram
+#print axioms GSW.W132_50.gram
+#print axioms GSW.W132_51.gram
+#print axioms GSW.W132_52.gram
+#print axioms GSW.W132_53.gram
+#print axioms GSW.W132_54.gram
+#print axioms GSW.W132_55.gram
+#print axioms GSW.W132_56.gram
+#print axioms GSW.W132_57.gram
+#print axioms GSW.W132_58.gram
+#print axioms GSW.W132_59.gram
+#print axioms GSW.W132_60.gram
+#print axioms GSW.W132_61.gram
+#print axioms GSW.W132_62.gram
+#print axioms GSW.W132_63.gram
+#print axioms GSW.W132_64.gram
+#print axioms GSW.W132_65.gram
+#print axioms GSW.W132_66.gram
+#print axioms GSW.W132_67.gram
+#print axioms GSW.W132_68.gram
+#print axioms GSW.W132_69.gram
+#print axioms GSW.W132_70.gram
+#print axioms GSW.W132_71.gram
+#print axioms GSW.W132_72.gram
+#print axioms GSW.W132_73.gram
+#print axioms GSW.W132_74.gram
+#print axioms GSW.W132_75.gram
+#print axioms GSW.W132_76.gram
+#print axioms GSW.W132_77.gram
+#print axioms GSW.W132_78.gram
+#print axioms GSW.W132_79.gram
+#print axioms GSW.W132_80.gram
+#print axioms GSW.W132_81.gram
+#print axioms GSW.W132_82.gram
+#print axioms GSW.W132_83.gram
+#print axioms GSW.W132_84.gram
+#print axioms GSW.W132_85.gram
+#print axioms GSW.W132_86.gram
+#print axioms GSW.W132_87.gram
+#print axioms GSW.W132_88.gram
+#print axioms GSW.W132_89.gram
+#print axioms GSW.W132_90.gram
+#print axioms GSW.W132_91.gram
+#print axioms GSW.W132_92.gram
+#print axioms GSW.W132_93.gram
+#print axioms GSW.W132_94.gram
+#print axioms GSW.W132_95.gram
+#print axioms GSW.W132_96.gram
+#print axioms GSW.W132_97.gram
+#print axioms GSW.W132_98.gram
+#print axioms GSW.W132_99.gram
+#print axioms GSW.W132_100.gram
+#print axioms GSW.W132_101.gram
+#print axioms GSW.W132_102.gram
+#print axioms GSW.W132_103.gram
+#print axioms GSW.W132_104.gram
+#print axioms GSW.W132_105.gram
+#print axioms GSW.W132_106.gram
+#print axioms GSW.W132_107.gram
+#print axioms GSW.W132_108.gram
+#print axioms GSW.W132_109.gram
+#print axioms GSW.W132_110.gram
+#print axioms GSW.W132_111.gram
+#print axioms GSW.W132_112.gram
+#print axioms GSW.W132_113.gram
+#print axioms GSW.W132_114.gram
+#print axioms GSW.W132_115.gram
+#print axioms GSW.W132_116.gram
+#print axioms GSW.W132_117.gram
+#print axioms GSW.W132_118.gram
+#print axioms GSW.W132_119.gram
+#print axioms GSW.W132_120.gram
+#print axioms GSW.W132_121.gram
+#print axioms GSW.W132_122.gram
+#print axioms GSW.W132_123.gram
+#print axioms GSW.W132_124.gram
+#print axioms GSW.W132_125.gram
+#print axioms GSW.W132_126.gram
+#print axioms GSW.W132_127.gram
+#print axioms GSW.W132_128.gram
+#print axioms GSW.W132_129.gram
+#print axioms GSW.W132_130.gram
+#print axioms GSW.W132_131.gram
+#print axioms GSW.W132_132.gram
+#print axioms GSW.W136_0.gram
+#print axioms GSW.W136_1.gram
+#print axioms GSW.W136_2.gram
+#print axioms GSW.W136_3.gram
+#print axioms GSW.W136_4.gram
+#print axioms GSW.W136_5.gram
+#print axioms GSW.W136_6.gram
+#print axioms GSW.W136_7.gram
+#print axioms GSW.W136_8.gram
+#print axioms GSW.W136_9.gram
+#print axioms GSW.W136_10.gram
+#print axioms GSW.W136_11.gram
+#print axioms GSW.W136_12.gram
+#print axioms GSW.W136_13.gram
+#print axioms GSW.W136_14.gram
+#print axioms GSW.W136_15.gram
+#print axioms GSW.W136_16.gram
+#print axioms GSW.W136_17.gram
+#print axioms GSW.W136_18.gram
+#print axioms GSW.W136_19.gram
+#print axioms GSW.W136_20.gram
+#print axioms GSW.W136_21.gram
+#print axioms GSW.W136_22.gram
+#print axioms GSW.W136_23.gram
+#print axioms GSW.W136_24.gram
+#print axioms GSW.W136_25.gram
+#print axioms GSW.W136_26.gram
+#print axioms GSW.W136_27.gram
+#print axioms GSW.W136_28.gram
+#print axioms GSW.W136_29.gram
+#print axioms GSW.W136_30.gram
+#print axioms GSW.W136_31.gram
+#print axioms GSW.W136_32.gram
+#print axioms GSW.W136_33.gram
+#print axioms GSW.W136_34.gram
+#print axioms GSW.W136_35.gram
+#print axioms GSW.W136_36.gram
+#print axioms GSW.W136_37.gram
+#print axioms GSW.W136_38.gram
+#print axioms GSW.W136_39.gram
+#print axioms GSW.W136_40.gram
+#print axioms GSW.W136_41.gram
+#print axioms GSW.W136_42.gram
+#print axioms GSW.W136_43.gram
+#print axioms GSW.W136_44.gram
+#print axioms GSW.W136_45.gram
+#print axioms GSW.W136_46.gram
+#print axioms GSW.W136_47.gram
+#print axioms GSW.W136_48.gram
+#print axioms GSW.W136_49.gram
+#print axioms GSW.W136_50.gram
+#print axioms GSW.W136_51.gram
+#print axioms GSW.W136_52.gram
+#print axioms GSW.W136_53.gram
+#print axioms GSW.W136_54.gram
+#print axioms GSW.W136_55.gram
+#print axioms GSW.W136_56.gram
+#print axioms GSW.W136_57.gram
+#print axioms GSW.W136_58.gram
+#print axioms GSW.W136_59.gram
+#print axioms GSW.W136_60.gram
+#print axioms GSW.W136_61.gram
+#print axioms GSW.W136_62.gram
+#print axioms GSW.W136_63.gram
+#print axioms GSW.W136_64.gram
+#print axioms GSW.W136_65.gram
+#print axioms GSW.W136_66.gram
+#print axioms GSW.W136_67.gram
+#print axioms GSW.W136_68.gram
+#print axioms GSW.W136_69.gram
+#print axioms GSW.W136_70.gram
+#print axioms GSW.W136_71.gram
+#print axioms GSW.W136_72.gram
+#print axioms GSW.W136_73.gram
+#print axioms GSW.W136_74.gram
+#print axioms GSW.W136_75.gram
+#print axioms GSW.W136_76.gram
+#print axioms GSW.W136_77.gram
+#print axioms GSW.W136_78.gram
+#print axioms GSW.W136_79.gram
+#print axioms GSW.W136_80.gram
+#print axioms GSW.W136_81.gram
+#print axioms GSW.W136_82.gram
+#print axioms GSW.W136_83.gram
+#print axioms GSW.W136_84.gram
+#print axioms GSW.W136_85.gram
+#print axioms GSW.W136_86.gram
+#print axioms GSW.W136_87.gram
+#print axioms GSW.W136_88.gram
+#print axioms GSW.W136_89.gram
+#print axioms GSW.W136_90.gram
+#print axioms GSW.W136_91.gram
+#print axioms GSW.W136_92.gram
+#print axioms GSW.W136_93.gram
+#print axioms GSW.W136_94.gram
+#print axioms GSW.W136_95.gram
+#print axioms GSW.W136_96.gram
+#print axioms GSW.W136_97.gram
+#print axioms GSW.W136_98.gram
+#print axioms GSW.W136_99.gram
+#print axioms GSW.W136_100.gram
+#print axioms GSW.W136_101.gram
+#print axioms GSW.W136_102.gram
+#print axioms GSW.W136_103.gram
+#print axioms GSW.W136_104.gram
+#print axioms GSW.W136_105.gram
+#print axioms GSW.W136_106.gram
+#print axioms GSW.W136_107.gram
+#print axioms GSW.W136_108.gram
+#print axioms GSW.W136_109.gram
+#print axioms GSW.W136_110.gram
+#print axioms GSW.W136_111.gram
+#print axioms GSW.W136_112.gram
+#print axioms GSW.W136_113.gram
+#print axioms GSW.W136_114.gram
+#print axioms GSW.W136_115.gram
+#print axioms GSW.W136_116.gram
+#print axioms GSW.W136_117.gram
+#print axioms GSW.W136_118.gram
+#print axioms GSW.W136_119.gram
+#print axioms GSW.W136_120.gram
+#print axioms GSW.W136_121.gram
+#print axioms GSW.W136_122.gram
+#print axioms GSW.W136_123.gram
+#print axioms GSW.W136_124.gram
+#print axioms GSW.W136_125.gram
+#print axioms GSW.W136_126.gram
+#print axioms GSW.W136_127.gram
+#print axioms GSW.W136_128.gram
+#print axioms GSW.W136_129.gram
+#print axioms GSW.W136_130.gram
+#print axioms GSW.W136_131.gram
+#print axioms GSW.W136_132.gram
+#print axioms GSW.W136_133.gram
+#print axioms GSW.W136_134.gram
+#print axioms GSW.W136_136.gram
+#print axioms GSW.W140_0.gram
+#print axioms GSW.W140_1.gram
+#print axioms GSW.W140_2.gram
+#print axioms GSW.W140_3.gram
+#print axioms GSW.W140_4.gram
+#print axioms GSW.W140_5.gram
+#print axioms GSW.W140_6.gram
+#print axioms GSW.W140_7.gram
+#print axioms GSW.W140_8.gram
+#print axioms GSW.W140_9.gram
+#print axioms GSW.W140_10.gram
+#print axioms GSW.W140_11.gram
+#print axioms GSW.W140_12.gram
+#print axioms GSW.W140_13.gram
+#print axioms GSW.W140_14.gram
+#print axioms GSW.W140_15.gram
+#print axioms GSW.W140_16.gram
+#print axioms GSW.W140_17.gram
+#print axioms GSW.W140_18.gram
+#print axioms GSW.W140_19.gram
+#print axioms GSW.W140_20.gram
+#print axioms GSW.W140_21.gram
+#print axioms GSW.W140_22.gram
+#print axioms GSW.W140_23.gram
+#print axioms GSW.W140_24.gram
+#print axioms GSW.W140_25.gram
+#print axioms GSW.W140_26.gram
+#print axioms GSW.W140_27.gram
+#print axioms GSW.W140_28.gram
+#print axioms GSW.W140_29.gram
+#print axioms GSW.W140_30.gram
+#print axioms GSW.W140_31.gram
+#print axioms GSW.W140_32.gram
+#print axioms GSW.W140_33.gram
+#print axioms GSW.W140_34.gram
+#print axioms GSW.W140_35.gram
+#print axioms GSW.W140_36.gram
+#print axioms GSW.W140_37.gram
+#print axioms GSW.W140_38.gram
+#print axioms GSW.W140_39.gram
+#print axioms GSW.W140_40.gram
+#print axioms GSW.W140_41.gram
+#print axioms GSW.W140_42.gram
+#print axioms GSW.W140_43.gram
+#print axioms GSW.W140_44.gram
+#print axioms GSW.W140_45.gram
+#print axioms GSW.W140_46.gram
+#print axioms GSW.W140_47.gram
+#print axioms GSW.W140_48.gram
+#print axioms GSW.W140_49.gram
+#print axioms GSW.W140_50.gram
+#print axioms GSW.W140_51.gram
+#print axioms GSW.W140_52.gram
+#print axioms GSW.W140_53.gram
+#print axioms GSW.W140_54.gram
+#print axioms GSW.W140_55.gram
+#print axioms GSW.W140_56.gram
+#print axioms GSW.W140_57.gram
+#print axioms GSW.W140_58.gram
+#print axioms GSW.W140_59.gram
+#print axioms GSW.W140_60.gram
+#print axioms GSW.W140_61.gram
+#print axioms GSW.W140_62.gram
+#print axioms GSW.W140_63.gram
+#print axioms GSW.W140_64.gram
+#print axioms GSW.W140_65.gram
+#print axioms GSW.W140_66.gram
+#print axioms GSW.W140_67.gram
+#print axioms GSW.W140_68.gram
+#print axioms GSW.W140_69.gram
+#print axioms GSW.W140_70.gram
+#print axioms GSW.W140_71.gram
+#print axioms GSW.W140_72.gram
+#print axioms GSW.W140_73.gram
+#print axioms GSW.W140_74.gram
+#print axioms GSW.W140_75.gram
+#print axioms GSW.W140_76.gram
+#print axioms GSW.W140_77.gram
+#print axioms GSW.W140_78.gram
+#print axioms GSW.W140_79.gram
+#print axioms GSW.W140_80.gram
+#print axioms GSW.W140_81.gram
+#print axioms GSW.W140_82.gram
+#print axioms GSW.W140_83.gram
+#print axioms GSW.W140_84.gram
+#print axioms GSW.W140_85.gram
+#print axioms GSW.W140_86.gram
+#print axioms GSW.W140_87.gram
+#print axioms GSW.W140_88.gram
+#print axioms GSW.W140_89.gram
+#print axioms GSW.W140_90.gram
+#print axioms GSW.W140_91.gram
+#print axioms GSW.W140_92.gram
+#print axioms GSW.W140_93.gram
+#print axioms GSW.W140_94.gram
+#print axioms GSW.W140_95.gram
+#print axioms GSW.W140_96.gram
+#print axioms GSW.W140_97.gram
+#print axioms GSW.W140_98.gram
+#print axioms GSW.W140_99.gram
+#print axioms GSW.W140_100.gram
+#print axioms GSW.W140_101.gram
+#print axioms GSW.W140_102.gram
+#print axioms GSW.W140_103.gram
+#print axioms GSW.W140_104.gram
+#print axioms GSW.W140_105.gram
+#print axioms GSW.W140_106.gram
+#print axioms GSW.W140_107.gram
+#print axioms GSW.W140_108.gram
+#print axioms GSW.W140_109.gram
+#print axioms GSW.W140_110.gram
+#print axioms GSW.W140_111.gram
+#print axioms GSW.W140_112.gram
+#print axioms GSW.W140_113.gram
+#print axioms GSW.W140_114.gram
+#print axioms GSW.W140_115.gram
+#print axioms GSW.W140_116.gram
+#print axioms GSW.W140_117.gram
+#print axioms GSW.W140_118.gram
+#print axioms GSW.W140_119.gram
+#print axioms GSW.W140_120.gram
+#print axioms GSW.W140_121.gram
+#print axioms GSW.W140_122.gram
+#print axioms GSW.W140_123.gram
+#print axioms GSW.W140_124.gram
+#print axioms GSW.W140_125.gram
+#print axioms GSW.W140_126.gram
+#print axioms GSW.W140_127.gram
+#print axioms GSW.W140_128.gram
+#print axioms GSW.W140_129.gram
+#print axioms GSW.W140_130.gram
+#print axioms GSW.W140_131.gram
+#print axioms GSW.W140_132.gram
+#print axioms GSW.W140_133.gram
+#print axioms GSW.W140_134.gram
+#print axioms GSW.W140_135.gram
+#print axioms GSW.W140_136.gram
+#print axioms GSW.W140_137.gram
+#print axioms GSW.W140_138.gram
+#print axioms GSW.W140_140.gram
+#print axioms GSW.W148_0.gram
+#print axioms GSW.W148_1.gram
+#print axioms GSW.W148_2.gram
+#print axioms GSW.W148_3.gram
+#print axioms GSW.W148_4.gram
+#print axioms GSW.W148_5.gram
+#print axioms GSW.W148_6.gram
+#print axioms GSW.W148_7.gram
+#print axioms GSW.W148_8.gram
+#print axioms GSW.W148_9.gram
+#print axioms GSW.W148_10.gram
+#print axioms GSW.W148_11.gram
+#print axioms GSW.W148_12.gram
+#print axioms GSW.W148_13.gram
+#print axioms GSW.W148_14.gram
+#print axioms GSW.W148_15.gram
+#print axioms GSW.W148_16.gram
+#print axioms GSW.W148_17.gram
+#print axioms GSW.W148_18.gram
+#print axioms GSW.W148_19.gram
+#print axioms GSW.W148_20.gram
+#print axioms GSW.W148_21.gram
+#print axioms GSW.W148_22.gram
+#print axioms GSW.W148_23.gram
+#print axioms GSW.W148_24.gram
+#print axioms GSW.W148_25.gram
+#print axioms GSW.W148_26.gram
+#print axioms GSW.W148_27.gram
+#print axioms GSW.W148_28.gram
+#print axioms GSW.W148_29.gram
+#print axioms GSW.W148_30.gram
+#print axioms GSW.W148_31.gram
+#print axioms GSW.W148_32.gram
+#print axioms GSW.W148_33.gram
+#print axioms GSW.W148_34.gram
+#print axioms GSW.W148_35.gram
+#print axioms GSW.W148_36.gram
+#print axioms GSW.W148_37.gram
+#print axioms GSW.W148_38.gram
+#print axioms GSW.W148_39.gram
+#print axioms GSW.W148_40.gram
+#print axioms GSW.W148_41.gram
+#print axioms GSW.W148_42.gram
+#print axioms GSW.W148_43.gram
+#print axioms GSW.W148_44.gram
+#print axioms GSW.W148_45.gram
+#print axioms GSW.W148_46.gram
+#print axioms GSW.W148_47.gram
+#print axioms GSW.W148_48.gram
+#print axioms GSW.W148_49.gram
+#print axioms GSW.W148_50.gram
+#print axioms GSW.W148_51.gram
+#print axioms GSW.W148_52.gram
+#print axioms GSW.W148_53.gram
+#print axioms GSW.W148_54.gram
+#print axioms GSW.W148_55.gram
+#print axioms GSW.W148_56.gram
+#print axioms GSW.W148_57.gram
+#print axioms GSW.W148_58.gram
+#print axioms GSW.W148_59.gram
+#print axioms GSW.W148_60.gram
+#print axioms GSW.W148_61.gram
+#print axioms GSW.W148_62.gram
+#print axioms GSW.W148_63.gram
+#print axioms GSW.W148_64.gram
+#print axioms GSW.W148_65.gram
+#print axioms GSW.W148_66.gram
+#print axioms GSW.W148_67.gram
+#print axioms GSW.W148_68.gram
+#print axioms GSW.W148_69.gram
+#print axioms GSW.W148_70.gram
+#print axioms GSW.W148_71.gram
+#print axioms GSW.W148_72.gram
+#print axioms GSW.W148_73.gram
+#print axioms GSW.W148_74.gram
+#print axioms GSW.W148_75.gram
+#print axioms GSW.W148_76.gram
+#print axioms GSW.W148_77.gram
+#print axioms GSW.W148_78.gram
+#print axioms GSW.W148_79.gram
+#print axioms GSW.W148_80.gram
+#print axioms GSW.W148_81.gram
+#print axioms GSW.W148_82.gram
+#print axioms GSW.W148_83.gram
+#print axioms GSW.W148_84.gram
+#print axioms GSW.W148_85.gram
+#print axioms GSW.W148_86.gram
+#print axioms GSW.W148_87.gram
+#print axioms GSW.W148_88.gram
+#print axioms GSW.W148_89.gram
+#print axioms GSW.W148_90.gram
+#print axioms GSW.W148_91.gram
+#print axioms GSW.W148_92.gram
+#print axioms GSW.W148_93.gram
+#print axioms GSW.W148_94.gram
+#print axioms GSW.W148_95.gram
+#print axioms GSW.W148_96.gram
+#print axioms GSW.W148_97.gram
+#print axioms GSW.W148_98.gram
+#print axioms GSW.W148_99.gram
+#print axioms GSW.W148_100.gram
+#print axioms GSW.W148_101.gram
+#print axioms GSW.W148_102.gram
+#print axioms GSW.W148_103.gram
+#print axioms GSW.W148_104.gram
+#print axioms GSW.W148_105.gram
+#print axioms GSW.W148_106.gram
+#print axioms GSW.W148_107.gram
+#print axioms GSW.W148_108.gram
+#print axioms GSW.W148_109.gram
+#print axioms GSW.W148_110.gram
+#print axioms GSW.W148_111.gram
+#print axioms GSW.W148_112.gram
+#print axioms GSW.W148_113.gram
+#print axioms GSW.W148_114.gram
+#print axioms GSW.W148_115.gram
+#print axioms GSW.W148_116.gram
+#print axioms GSW.W148_117.gram
+#print axioms GSW.W148_118.gram
+#print axioms GSW.W148_119.gram
+#print axioms GSW.W148_120.gram
+#print axioms GSW.W148_121.gram
+#print axioms GSW.W148_122.gram
+#print axioms GSW.W148_123.gram
+#print axioms GSW.W148_124.gram
+#print axioms GSW.W148_125.gram
+#print axioms GSW.W148_127.gram
+#print axioms GSW.W148_128.gram
+#print axioms GSW.W148_132.gram
+#print axioms GSW.W148_139.gram
+#print axioms GSW.W148_142.gram
+#print axioms GSW.W148_143.gram
+#print axioms GSW.W148_144.gram
+#print axioms GSW.W148_145.gram
+#print axioms GSW.W148_146.gram
+#print axioms GSW.W148_148.gram
