@@ -18,7 +18,7 @@ date_footer: "YYYY-MM-DD"
 header_title: "Balancing Scales with Zeros"
 ---
 
-Version 1.0, 2026-12-09. This text is licensed under CC BY 4.0.
+Version 1.0.1, 2026-12-09. Concept DOI: https://doi.org/10.5281/zenodo.25026357. This text is licensed under CC BY 4.0.
 
 **Abstract.** This companion introduction explains the ideas behind *All Weighing Matrices of Order at Most 144*. We describe what a weighing matrix is, why the question "which sizes and weights exist?" is a natural relative of the Hadamard conjecture, which cases were, as far as we found, still open below order 150 in December 2026, and how a randomized search, an exact checker and the Lean proof assistant together settle every weight at the orders 116, 124, 132, 136 and 140.
 

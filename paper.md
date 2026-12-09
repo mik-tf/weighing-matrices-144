@@ -22,7 +22,7 @@ header_title: "All Weighing Matrices of Order at Most 144"
 
 **Keywords.** Weighing matrices; Goethals-Seidel array; periodic autocorrelation; orthogonal designs; simulated annealing; Lean 4.
 
-*Version 1.0, 2026-12-09. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-09. Concept DOI: https://doi.org/10.5281/zenodo.25026357. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -239,7 +239,7 @@ Two limits apply to the whole paper. The route audit uses necessary conditions a
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/weighing-matrices-144; the archived DOI is added in version 1.0.1. The repository contains the witnesses (`witnesses/`, with the 646 used here bundled as `data/gs-witnesses.txt`), the certificate scripts (`code/gs_certificate.py`, `code/gs_crosscheck.py`), the exact checker (`code/check_witness.py`), the independent check of the [MQ26] matrices (`code/check_mq26.py`, with its output `code/check_mq26.log`), the annealer (`code/gs_sa.cpp`, `code/gs_sa_cuda.cu`), the route audit (`code/novelty_audit.py`), the Lean 4 development (`lean/GSW/`, with `lean/AxiomCheck.lean` and the build logs in `logs/m6f-lean/`), and the figure script (`code/make_figures.py`, with the benchmark output in `results/`).
+The code and data are archived at https://github.com/mik-tf/weighing-matrices-144. The repository contains the witnesses (`witnesses/`, with the 646 used here bundled as `data/gs-witnesses.txt`), the certificate scripts (`code/gs_certificate.py`, `code/gs_crosscheck.py`), the exact checker (`code/check_witness.py`), the independent check of the [MQ26] matrices (`code/check_mq26.py`, with its output `code/check_mq26.log`), the annealer (`code/gs_sa.cpp`, `code/gs_sa_cuda.cu`), the route audit (`code/novelty_audit.py`), the Lean 4 development (`lean/GSW/`, with `lean/AxiomCheck.lean` and the build logs in `logs/m6f-lean/`), and the figure script (`code/make_figures.py`, with the benchmark output in `results/`).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

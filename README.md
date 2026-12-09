@@ -1,5 +1,7 @@
 # All Weighing Matrices of Order at Most 144
 
+Concept DOI: https://doi.org/10.5281/zenodo.25026357
+
 Explicit construction and formal verification showing that a weighing matrix $W(n,k)$ ($n \times n$ matrix with entries in $\{0, 1, -1\}$ and $W W^{\mathsf T} = k I_n$) exists for every order $n \equiv 0 \pmod 4$ with $n \le 144$ and every weight $0 \le k \le n$.
 
 ## Main Results
