@@ -2,7 +2,7 @@
 title: "Balancing Scales with Zeros: Every Weighing Matrix up to Order 144"
 description: "A plain-language companion introduction to All Weighing Matrices of Order at Most 144."
 author: "Michaël Perreault"
-date: "2026-12-09"
+date: "2026-12-20"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,9 +18,11 @@ date_footer: "YYYY-MM-DD"
 header_title: "Balancing Scales with Zeros"
 ---
 
-Version 1.0.1, 2026-12-09. Concept DOI: https://doi.org/10.5281/zenodo.25026357. This text is licensed under CC BY 4.0.
-
 **Abstract.** This companion introduction explains the ideas behind *All Weighing Matrices of Order at Most 144*. We describe what a weighing matrix is, why the question "which sizes and weights exist?" is a natural relative of the Hadamard conjecture, which cases were, as far as we found, still open below order 150 in December 2026, and how a randomized search, an exact checker and the Lean proof assistant together settle every weight at the orders 116, 124, 132, 136 and 140.
+
+**Keywords.** Weighing matrices; Hadamard conjecture; Goethals-Seidel array; simulated annealing; exact verification; Lean 4.
+
+*Version 1.1, 2026-12-20. Concept DOI: https://doi.org/10.5281/zenodo.25026357. This text is licensed under CC BY 4.0.*
 
 # Weighing with a two-pan balance {#sec.balance}
 
@@ -63,17 +65,27 @@ This classical idea also has a limit. A short counting argument with remainders 
 
 To find the sequences we used *simulated annealing*. Start from random sequences with the right number of zeros and the right sums; measure how far the shift sums are from zero; then repeatedly swap two entries inside one sequence, keeping the swap if it helps and sometimes even if it hurts, so that the search does not get stuck. A careful implementation updates the error after a swap in about $m$ steps, so millions of swaps per second are possible, and a version for graphics cards runs thousands of searches side by side.
 
-For most weights this found sequences within seconds or minutes. A few weights near the top resisted for a long time, $W(140,126)$ above all. The trick that cracked it was to decide in advance *where the zeros go*. With $k = 126$ there are only 14 zeros in total spread over the four sequences, and spreading them evenly turned out to be a poor choice. Forcing at least 12 of them into a single sequence gave a witness in about half a minute on one graphics card, after more than half an hour of unfiltered search had failed. Figure 1 shows the resulting matrix.
+For most weights this found sequences within seconds or minutes. A few weights near the top resisted for a long time, $W(140,126)$ above all. A heuristic that helped in our graphics-card run was to restrict in advance *where the zeros go*. With $k = 126$ there are only 14 zeros in total across the four sequences, and forcing at least 12 of them into a single sequence produced a witness in about half a minute on one graphics card, after more than half an hour of unfiltered search had failed. Figure 1 shows the resulting matrix.
 
-![Left: the weighing matrix $W(140,126)$ built from our four sequences of length 35; orange is $+1$, blue is $-1$, white is $0$. Right: the product $W W^{\mathsf T}$, which is $126$ on the diagonal (black) and $0$ everywhere else (white).](figures/fig_intro_w140_126.png){width=100%}
+```{=latex}
+\makeatletter\let\shsavedfps\fps@figure\def\fps@figure{H}\makeatother
+```
+
+![Left: the weighing matrix $W(140,126)$ built from our four sequences of length 35; orange is $+1$, blue is $-1$, white is $0$. Right: the product $W W^{\mathsf T}$, which is $126$ on the diagonal (black) and $0$ everywhere else (white).](figures/fig_intro_w140_126.png){width=75%}
+
+```{=latex}
+\makeatletter\let\fps@figure\shsavedfps\makeatother
+```
 
 <!-- audio-description
 Here in Figure 1 we see two square images side by side. The left one is a 140 by 140 mosaic of orange, blue and white pixels (orange for +1, blue for -1, white for 0), the weighing matrix built from four sequences of length 35, with a visible pattern of sixteen blocks. The right one is the product of the matrix with its transpose: a single black diagonal line on a white background, because every row has 126 nonzero entries and any two different rows are orthogonal.
 -->
 
+Figure 1 displays the sixteen-block circulant pattern of $W(140,126)$ on the left and its clean diagonal product $W W^{\mathsf T} = 126 I$ on the right. While concentrating the zeros into one sequence produced this witness in an unrepeated graphics-card run, a controlled follow-up benchmark on a single CPU core did not reproduce it as a confirmed speedup, so we report that rule strictly as an exploratory heuristic.
+
 # Making sure it is right {#sec.check}
 
-A search program can have bugs, so its answers are checked twice, by tools that know nothing about the search. A short script rebuilds every full matrix in exact integer arithmetic and multiplies it by its transpose. And the result at the five new orders is a theorem of the Lean proof assistant [MU21] with its mathematics library Mathlib [Mat20]. Lean contains a general proof that the Goethals-Seidel pattern works whenever the shift condition holds; for each of the 646 nonzero sets of sequences, Lean's small trusted kernel computes the shift sums itself. The final statement says, in plain matrix language, that for each of the five orders and every weight there is a table of zeros and signs with $W W^{\mathsf T} = k I$. It uses only the three standard axioms of Lean's logic and no unverified shortcuts.
+A search program can have bugs, so its answers are checked twice, by tools that know nothing about the search. A short script rebuilds every full matrix in exact integer arithmetic and multiplies it by its transpose. And the result at the five new orders is a theorem of the Lean proof assistant [MU21] with its mathematics library Mathlib [Mat20]. Lean contains a general proof that the Goethals-Seidel pattern works whenever the shift condition holds; for each of the 646 nonzero sets of sequences, Lean's small trusted kernel computes the shift sums itself. The final statement says, in plain matrix language, that for each of the five orders and every weight there is a table of zeros and signs with $W W^{\mathsf T} = k I$. It uses only the three standard axioms of Lean's logic and no unverified shortcuts. The earlier orders up to 108 from the preprint [MQ26] are re-checked by an exact integer script rather than formalized in Lean, while orders 112, 120, 128 and 144 rest on the published theorems of [KS93].
 
 # What is new, and what is not {#sec.new}
 

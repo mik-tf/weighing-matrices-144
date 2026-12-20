@@ -1,8 +1,8 @@
 ---
 title: "All Weighing Matrices of Order at Most 144"
-description: "We show that a weighing matrix W(n,k) exists for every order n divisible by 4 with n at most 144 and every weight k with 0 <= k <= n. The orders 116, 124, 132, 136 and 140 were open; we close them with explicit Goethals-Seidel quadruples found by a stochastic search, checked by an exact script and formalized in Lean 4 with Mathlib."
+description: "We prove a finite computational order-closure showing a weighing matrix W(n,k) exists for every order n divisible by 4 up to 144 and every 0 <= k <= n. Orders 116, 124, 132, 136 and 140 are closed by Goethals-Seidel quadruples and two Paley-type skew matrices formalized in Lean 4 with Mathlib; earlier orders rest on classical families and exact checks of Macias-Quintero."
 author: "Michaël Perreault"
-date: "2026-12-09"
+date: "2026-12-20"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,11 +18,13 @@ date_footer: "YYYY-MM-DD"
 header_title: "All Weighing Matrices of Order at Most 144"
 ---
 
-**Abstract.** A weighing matrix $W(n,k)$ is an $n \times n$ matrix with entries in $\{0, 1, -1\}$ such that $W W^{\mathsf T} = k I_n$. We show that a $W(n,k)$ exists for every order $n \equiv 0 \pmod 4$ with $n \le 144$ and every weight $0 \le k \le n$. Explicit matrices for all $n \le 108$ were given by Macías-Quintero [MQ26], and we re-checked all 1512 of them in exact arithmetic; the orders 112, 120, 128 and 144 follow from classical families of orthogonal designs [KS93]. As far as we found (9 December 2026), the five remaining orders 116, 124, 132, 136 and 140 were open. We close them with explicit Goethals-Seidel quadruples of ternary sequences of length $n/4$: one quadruple for every weight at orders 116, 124 and 132, and for every weight except $k = n - 1$ at orders 136 and 140, where we use Paley-type skew weighing matrices instead (Paley $q = 139$, and the skew double of Paley $q = 67$). The quadruples were found by simulated annealing on the summed periodic autocorrelation, helped by a simple filter on the zero pattern of the four sequences. Every quadruple is checked by an exact integer script, and the full statement, for all 653 pairs $(n,k)$ at the five orders, is a theorem of Lean 4 with Mathlib that depends only on the standard axioms; the remaining orders rest on [KS93] and on our exact check of the matrices of the recent preprint [MQ26], which are not formalized. A route audit against sums, products and the classical families listed finds no earlier construction for 194 of these pairs, among them $W(140,126)$, for which no direct sum, Kronecker product or circulant route exists. At order 148 we construct all but 12 weights; this part is checked by script and is outside the formal statement.
+Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
+
+**Abstract.** A weighing matrix $W(n,k)$ is an $n \times n$ matrix with entries in $\{0, 1, -1\}$ such that $W W^{\mathsf T} = k I_n$. We present a finite computational order-closure in the tradition of Koukouvinos, Seberry, and Kotsireas showing that a $W(n,k)$ exists for every order $n \equiv 0 \pmod 4$ with $n \le 144$ and every weight $0 \le k \le n$, combining classical Goethals-Seidel arrays, Paley constructions, and simulated annealing with kernel-checked verification. Explicit matrices for all $n \le 108$ were given in the October 2026 preprint of Macías-Quintero [MQ26], and we independently re-checked all 1512 of them in exact integer arithmetic; the orders 112, 120, 128 and 144 follow from classical families of orthogonal designs of Koukouvinos and Seberry [KS93]. As far as we found (9 December 2026), the five remaining orders 116, 124, 132, 136 and 140 were open. We close them with 646 explicit nonzero Goethals-Seidel quadruples of ternary sequences of length $n/4$ (plus $k = 0$) and two Paley-type skew weighing matrices for $k = n - 1$ at orders 136 and 140 (Paley $q = 139$, and the skew double of Paley $q = 67$). The quadruples were found by simulated annealing on the summed periodic autocorrelation, aided by a zero-profile search heuristic whose GPU hit on $W(140,126)$ was not reproduced as a single-core CPU speedup. The formalization boundary is explicit: every quadruple is checked by an exact integer script, and the existence statement for all 653 pairs $(n,k)$ at the five newly closed orders is proved in Lean 4 with Mathlib (`weighing_five_orders_complete`, zero `sorry`, zero `native_decide`, standard axioms only), whereas the remaining orders rest on [KS93] and on our exact integer script re-check of the preprint [MQ26], neither of which is formalized in Lean. A route audit against sums, products and the listed classical families finds no earlier construction for 194 of these pairs, among them $W(140,126)$, for which no direct sum, Kronecker product or circulant route exists. At order 148 we construct all but 12 weights; this part is checked by script and is outside the formal statement.
 
 **Keywords.** Weighing matrices; Goethals-Seidel array; periodic autocorrelation; orthogonal designs; simulated annealing; Lean 4.
 
-*Version 1.0.1, 2026-12-09. Concept DOI: https://doi.org/10.5281/zenodo.25026357. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.1, 2026-12-20. Concept DOI: https://doi.org/10.5281/zenodo.25026357. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -50,7 +52,7 @@ For every $n \equiv 0 \pmod 4$ with $n \le 144$ and every integer $k$ with $0 \l
 \begin{proof}
 ```
 
-For $n = 0$ there is nothing to prove, and for $k = 0$ the zero matrix works. Orders $4 \le n \le 108$ are closed by the explicit tables of [MQ26], and orders 112, 120, 128 and 144 by the classical families of [KS93] (Section [2](#sec.lit)). For the other five orders the matrices are the Goethals-Seidel witnesses of Section [3](#sec.gs) and the two Paley matrices of Section [3](#sec.gs), and Section [5](#sec.cert) certifies them exactly and in Lean 4. Only this last part is formalized. The orders 112, 120, 128 and 144 rest on the theorems of [KS93]. For the orders up to 108 we re-checked the matrices of [MQ26] ourselves: our script `code/check_mq26.py` reads, for each of the 1512 pairs $(n,k)$ with $4 \le n \le 108$, the full matrix stored in the data repository of [MQ26] (commit `9edd3d9`, archived at doi:10.5281/zenodo.23484194), ignores how it was built, and checks in exact integer arithmetic that it is an $n \times n$ ternary matrix with $W W^{\mathsf T} = k I_n$. All 1512 pass (`code/check_mq26.log`). The remark in [MQ26] that the status of thirteen pairs "is still being checked" concerns their priority in the literature, not their correctness.
+For $n = 0$ there is nothing to prove, and for $k = 0$ the zero matrix works. Orders $4 \le n \le 108$ are closed by the explicit tables of [MQ26], and orders 112, 120, 128 and 144 by the classical families of [KS93] (Section [2](#sec.lit)). For the other five orders the matrices are the Goethals-Seidel witnesses of Section [3](#sec.gs) and the two Paley matrices of Section [3](#sec.gs), and Section [5](#sec.cert) certifies them exactly and in Lean 4. Only this last part is formalized. The orders 112, 120, 128 and 144 rest on the theorems of [KS93]. For the orders up to 108, we independently re-checked every matrix from the 2026 preprint [MQ26] ourselves: our script `code/check_mq26.py` reads, for each of the 1512 pairs $(n,k)$ with $4 \le n \le 108$, the full matrix stored in the data repository of [MQ26] (commit `9edd3d9`, archived at doi:10.5281/zenodo.23484194), ignores how it was built, and checks in exact integer arithmetic that it is an $n \times n$ ternary matrix with $W W^{\mathsf T} = k I_n$. All 1512 pass (`code/check_mq26.log`). The remark in [MQ26] that the status of thirteen pairs "is still being checked" concerns their priority in the literature, not their correctness.
 
 ```{=latex}
 \end{proof}
@@ -59,7 +61,7 @@ For $n = 0$ there is nothing to prove, and for $k = 0$ the zero matrix works. Or
 For the five orders that were open, Theorem 1 is the Lean 4 theorem `weighing_five_orders_complete`, whose statement is reproduced in Section [5](#sec.cert). Its proof contains an explicit matrix for each of the 653 pairs $(n,k)$. The contributions are:
 
 1. **Explicit witnesses.** 646 Goethals-Seidel quadruples of ternary sequences, one for every weight $k \ge 1$ at orders 116, 124 and 132 and for every weight $k \ne n - 1$ at orders 136 and 140 (Section [3](#sec.gs)); for $k = 0$ the all-zero quadruple is used. For $k = n - 1$ at these two orders we use skew-Hadamard matrices from the Paley construction; at order 136 this is forced within the Goethals-Seidel method, since a Goethals-Seidel array of order $4m$ with $m$ even never has weight $4m - 1$ (Lemma 1).
-2. **A search heuristic.** A compiled simulated annealer on the summed periodic autocorrelation, with a filter that keeps only row profiles whose zeros are concentrated in one sequence (Section [4](#sec.search)). This filter is what found $W(140,126)$.
+2. **A search heuristic.** A compiled simulated annealer on the summed periodic autocorrelation, paired with a zero-profile filter (`GS_ZMIN`) that keeps only row profiles whose zeros are concentrated in one sequence (Section [4](#sec.search)). Although this filter produced $W(140,126)$ in an unrepeated GPU run, our controlled 300 s single-core CPU benchmark did not reproduce a solve-time speedup, so we report it strictly as an unconfirmed search heuristic alongside the classical computational Goethals-Seidel and periodic-autocorrelation methods of Đoković, Golubitsky, and Kotsireas [DGK14] and Đoković and Kotsireas [DK15, DK18].
 3. **Formal certification.** Every witness is proved correct in Lean 4 with Mathlib by kernel evaluation of the autocorrelation conditions, on top of a general proof that the Goethals-Seidel array is orthogonal. The two Paley matrices are proved correct through a general theorem on Paley matrices (Section [5](#sec.cert)).
 4. **A route audit.** For 194 of the 653 pairs we found no route through smaller orders or classical families (Section [6](#sec.novelty)).
 
@@ -70,6 +72,8 @@ Figure 1 shows the resulting table for $108 \le n \le 148$.
 <!-- audio-description
 Here in Figure 1 we see a grid of colored cells, one row per order from 108 to 148 in steps of 4 and one column per weight from 0 to 148. The orders 108, 112, 120, 128 and 144 are grey all the way across. The rows 116, 124, 132, 136 and 140 mix blue cells, where a classical route exists, with orange cells, where only our new witness is known; the orange cells cluster at high weights. The row 148 is mostly blue and orange with twelve red cells near the top of the range. Cells to the right of the diagonal k equals n are white.
 -->
+
+Figure 1 highlights the main empirical pattern of the existence table across $108 \le n \le 148$: the orange cells requiring new Goethals-Seidel witnesses cluster in the upper weight band between $n/2$ and $n - 2$, and the twelve red cells without witnesses at order 148 lie in the same upper band. Section [2](#sec.lit) records the prior literature status of each row in detail.
 
 # Status of the orders 108 to 148 {#sec.lit}
 
@@ -177,6 +181,8 @@ To give a reproducible measure of the effect, we ran the CPU annealer on one cor
 Here in Figure 2 we see two panels. The left panel plots the wall-clock solve time, in seconds on a log scale, for each of the 17 weights at order 116 found by the CPU search. The right panel shows, for the two targets W(140,126) and W(148,122), the lowest cost reached by each seed in 300 seconds, with the filter off and on side by side; a cost of zero would mean a witness.
 -->
 
+Figure 2(a) confirms that CPU solve times span several orders of magnitude even within order 116, while Figure 2(b) shows that the controlled 300 s single-core runs narrow the residual cost $E$ slightly under `GS_ZMIN` without reaching $E = 0$. The zero-profile filter is therefore documented strictly as a heuristic aid from our exploratory runs rather than a verified speedup.
+
 # Certification {#sec.cert}
 
 **Exact check.** The script `check_witness.py` reads a quadruple, builds the full $4m \times 4m$ Goethals-Seidel matrix in integer arithmetic, and checks that the entries are ternary and that $G G^{\mathsf T} = k I$ entry by entry. All 809 GS witness files in the repository (the files `GS*.txt` in `witnesses/gs6b`, `gs6c`, `gs6d` and `gs6e`) pass, including those for orders 112, 120 and 148. These are 806 distinct pairs $(n,k)$, plus two extra witnesses at order 108 and one file present in two folders; the run is logged in `logs/m6f-lean/check_witness_809.txt`.
@@ -225,17 +231,33 @@ A search of arXiv, OpenAlex, Crossref and Zenodo, together with the sources abov
 
 One pair stands out. For $W(140,126)$ no direct sum, no Kronecker product and no Goethals-Seidel array of circulant weighing matrices applies; the last would need four squares at most 35 with sum 126, but $4 \cdot 25 = 100 < 126$. A direct sum $W(a,126) \oplus W(140-a,126)$ would need both orders to be at least 126. A Kronecker product $W(a, k_1) \otimes W(b, k_2)$ with $ab = 140$ needs $k_1 k_2 = 126$, $k_1 \le a$ and $k_2 \le b$; by symmetry we take $a < b$, so $(a,b)$ is one of $(2,70)$, $(4,35)$, $(5,28)$, $(7,20)$, $(10,14)$, and either factor may carry the larger weight. Going through the divisors of 126, the only splits with both weights in range are $W(2,2) \otimes W(70,63)$, $W(7,7) \otimes W(20,18)$ and $W(10,9) \otimes W(14,14)$; every other split has a weight larger than its order (for $(4,35)$, $k_1 \le 4$ forces $k_2 \ge 31.5$ and no divisor of 126 lies in $[32,35]$; for $(5,28)$, $k_1 \le 5$ forces $k_2 \ge 25.2$ and no divisor of 126 lies in $[26,28]$). None of the three exists. A $W(n,k)$ with $n \equiv 2 \pmod 4$ requires $k$ to be a sum of two squares [GS79, CK07], which rules out $W(70,63)$ ($63 = 9 \cdot 7$) and $W(14,14)$ ($14 = 2 \cdot 7$); and a $W(n,k)$ with $n$ odd requires $k$ to be a square [GS79, CK07], which rules out $W(7,7)$. The witness for $W(140,126)$ is shown in Figure 3.
 
+```{=latex}
+\makeatletter\let\shsavedfps\fps@figure\def\fps@figure{H}\makeatother
+```
+
 ![The matrix $W(140,126)$ built from our GS witness of length 35 (left; orange is $+1$, blue is $-1$, white is $0$), and its Gram matrix $W W^{\mathsf T} = 126 I$ (right; black is $126$, white is $0$).](figures/fig_intro_w140_126.png){width=100%}
+
+```{=latex}
+\makeatletter\let\fps@figure\shsavedfps\makeatother
+```
 
 <!-- audio-description
 Here in Figure 3 we see two square images side by side. The left one is the 140 by 140 matrix W(140,126) drawn as a mosaic of orange, blue and white pixels (orange for +1, blue for -1, white for 0), made of sixteen circulant blocks of size 35 with a visible block pattern. The right one is its Gram matrix, which is a single black diagonal line on a white background, showing that distinct rows are orthogonal and each row has 126 nonzero entries.
 -->
+
+Figure 3 illustrates the sixteen-block circulant geometry of our $W(140,126)$ witness on the left and its exact diagonal Gram matrix $126 I_{140}$ on the right, visually confirming the zero off-diagonal inner products verified algebraically in Lean 4 and by `code/check_witness.py`.
 
 # Order 148 and limits {#sec.limits}
 
 At order 148 ($m = 37$) we have GS witnesses for 136 weights (135 nonzero quadruples and $k = 0$), all checked by the script; their Gram identities are formalized in Lean, and ternarity is checked by the script. The weight $k = 147$ comes from a skew-Hadamard matrix [KS08]. The twelve weights $126, 129, 130, 131, 133, 134, 135, 136, 137, 138, 140, 141$ have no witness. The route audit would credit $k = 130$ and $k = 136$ to $W(2,2) \otimes W(74, k/2)$, but $W(74,65)$ and $W(74,68)$ are only known to pass the sum-of-two-squares test, so we leave them open. We did not check all twelve against every construction in the literature, so order 148 is open for this work, not necessarily open in the literature.
 
 Two limits apply to the whole paper. The route audit uses necessary conditions at orders $n' \not\equiv 0 \pmod 4$, which can only shrink the list of 194 pairs, never enlarge it. And the search is heuristic: a failed search says nothing about non-existence. In particular we do not know whether a GS witness for $(140, 139)$ exists.
+
+# Concluding remarks {#sec.concluding}
+
+This paper provides a finite computational order-closure for weighing matrices up to order 144, belonging to the computational order-closure tradition of Koukouvinos and Seberry [KS93], Đoković, Golubitsky, and Kotsireas [DGK14], and Đoković and Kotsireas [DK15, DK18]. It combines classical Goethals-Seidel arrays, Paley constructions, and simulated annealing with kernel-checked verification. The trust boundary is explicit: the Lean 4 + Mathlib theorem `weighing_five_orders_complete` formally certifies all 653 pairs $(n,k)$ across the five newly closed orders $\{116, 124, 132, 136, 140\}$ using standard axioms only, whereas the headline $n \le 144$ statement additionally relies on the cited orthogonal-design theorems of Koukouvinos and Seberry [KS93] for orders 112, 120, 128, and 144 and on our exact integer script re-check (`code/check_mq26.py`) of the 1512 matrices in the October 2026 preprint of Macías-Quintero [MQ26] for orders $4 \le n \le 108$.
+
+On the algorithmic side, both the simulated annealer and the zero-profile filter (`GS_ZMIN`) are heuristic tools. Although `GS_ZMIN` produced the $W(140,126)$ witness during an unrepeated graphics-card run, our controlled 300 s single-core CPU benchmark did not reproduce a solve-time speedup, so the contribution of this work lies in the independently certified witness table and route audit rather than in a claimed search speedup.
 
 # Code and data {#sec.code .unnumbered}
 
@@ -255,7 +277,10 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 - **[WMdb]** *Online database of weighing matrices*, https://cargo.wlu.ca/AWM/LengthByWeight.html (accessed 9 December 2026).
 - **[CK07]** R. Craigen and H. Kharaghani, *Orthogonal designs*, in: C. J. Colbourn and J. H. Dinitz (eds.), Handbook of Combinatorial Designs, 2nd ed., Chapman and Hall/CRC, 2007.
 - **[BH65]** L. D. Baumert and M. Hall, *A new construction for Hadamard matrices*, Bull. Amer. Math. Soc. **71** (1965), 169-170, doi:10.1090/S0002-9904-1965-11273-3.
+- **[DGK14]** D. Ž. Đoković, O. Golubitsky, and I. S. Kotsireas, *Some new orders of Hadamard and skew-Hadamard matrices*, J. Combin. Des. **22** (2014), 270-277, doi:10.1002/jcd.21358.
 - **[Djo10]** D. Z. Djokovic, *On the base sequence conjecture*, Discrete Math. **310** (2010), 1956-1964, arXiv:1003.1454.
+- **[DK15]** D. Ž. Đoković and I. S. Kotsireas, *Compression of periodic complementary sequences and applications*, Des. Codes Cryptogr. **74** (2015), 365-377, doi:10.1007/s10623-013-9862-z.
+- **[DK18]** D. Ž. Đoković and I. S. Kotsireas, *Goethals-Seidel difference families with symmetric or skew base blocks*, Math. Comput. Sci. **12** (2018), 373-388, doi:10.1007/s11786-018-0381-1.
 - **[Tur74]** R. J. Turyn, *Hadamard matrices, Baumert-Hall units, four-symbol sequences, pulse compression, and surface wave encodings*, J. Combin. Theory Ser. A **16** (1974), 313-333, doi:10.1016/0097-3165(74)90056-9.
 - **[GS67]** J. M. Goethals and J. J. Seidel, *Orthogonal matrices with zero diagonal*, Canad. J. Math. **19** (1967), 1001-1010, doi:10.4153/CJM-1967-091-8.
 - **[KS08]** C. Koukouvinos and S. Stylianou, *On skew-Hadamard matrices*, Discrete Math. **308** (2008), 2723-2731, doi:10.1016/j.disc.2006.06.037.
@@ -265,3 +290,11 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 - **[MQ26]** A. Macías-Quintero, *Explicit weighing matrices $W(n,k)$ for all $n \equiv 0 \pmod 4$ with $4 \le n \le 108$, and all $1 \le k \le n$*, preprint, arXiv:2610.33976 (2026).
 - **[MU21]** L. de Moura and S. Ullrich, *The Lean 4 theorem prover and programming language*, in: Automated Deduction, CADE 28, LNCS 12699 (2021), 625-635, doi:10.1007/978-3-030-79876-5_37.
 - **[Pal33]** R. E. A. C. Paley, *On orthogonal matrices*, J. Math. Phys. **12** (1933), 311-320, doi:10.1002/sapm1933121311.
+
+# Version history {#sec.version-history .unnumbered}
+
+**Version 1.1 (20 December 2026).** Clarified the scope of Theorem 1 as a finite computational order-closure using classical Goethals-Seidel, Paley, and stochastic-search methods, added verified citations to Đoković, Golubitsky, and Kotsireas [DGK14] and Đoković and Kotsireas [DK15, DK18], explicitly highlighted the formalization boundary between the Lean 4 certified orders $\{116, 124, 132, 136, 140\}$ and the cited [KS93] and script-checked preprint [MQ26] base cases, and ensured uniform honest framing of the zero-profile filter (`GS_ZMIN`) across the manuscript and companion introduction. Added the canonical Page-1 ORCID line, closing prose after Figures 1, 2, and 3 (and Figure 1 of the companion introduction), Concluding remarks, and rebuilt both PDFs. No theorem, witness record, Lean proof, or route-audit count changed.
+
+**Version 1.0.1 (9 December 2026).** Added the Zenodo Concept DOI (`10.5281/zenodo.25026357`) to the manuscript, metadata, and repository records.
+
+**Version 1.0 (9 December 2026).** Initial public release.
